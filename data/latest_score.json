@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-28T20:47:47-08:00",
+  "timestamp": "2026-11-28T21:06:31-08:00",
   "score": 88,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~53 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~35 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-11-29T04:48:16-08:00"
@@ -12,15 +12,15 @@
     "type": "moonrise",
     "time": "2026-11-28T21:11:13-08:00"
   },
-  "pressure_trend_hpa": -3.2,
+  "pressure_trend_hpa": -3.6,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 72.4,
-  "temp_f": 42.9,
-  "surface_pressure_hpa": 1004.8,
-  "cloud_cover_pct": 99.0,
+  "moon_illumination_pct": 72.3,
+  "temp_f": 43.0,
+  "surface_pressure_hpa": 1004.3,
+  "cloud_cover_pct": 100.0,
   "wind_mph": 1.0,
   "precip_in": 0.0,
   "score_breakdown": {
@@ -79,7 +79,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "moonrise@2026-11-28T21:11:13-08:00",
