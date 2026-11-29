@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-28T21:06:31-08:00",
+  "timestamp": "2026-11-28T21:18:17-08:00",
   "score": 88,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~35 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~23 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-11-29T04:48:16-08:00"
   },
   "next_minor_period": {
-    "type": "moonrise",
-    "time": "2026-11-28T21:11:13-08:00"
+    "type": "moonset",
+    "time": "2026-11-29T12:07:51-08:00"
   },
-  "pressure_trend_hpa": -3.6,
+  "pressure_trend_hpa": -3.7,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 72.3,
-  "temp_f": 43.0,
-  "surface_pressure_hpa": 1004.3,
+  "moon_illumination_pct": 72.2,
+  "temp_f": 42.5,
+  "surface_pressure_hpa": 1003.9,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 1.0,
+  "wind_mph": 1.5,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
@@ -39,7 +39,7 @@
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~43\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~42\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
