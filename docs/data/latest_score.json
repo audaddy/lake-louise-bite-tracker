@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T02:05:48-08:00",
-  "score": 64,
+  "timestamp": "2026-11-29T02:17:32-08:00",
+  "score": 67,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -12,30 +12,28 @@
     "type": "moonset",
     "time": "2026-11-29T12:07:51-08:00"
   },
-  "pressure_trend_hpa": -2.3,
+  "pressure_trend_hpa": -2.5,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 70.1,
-  "temp_f": 40.9,
-  "surface_pressure_hpa": 1001.0,
-  "cloud_cover_pct": 61.0,
-  "wind_mph": 0.3,
+  "moon_illumination_pct": 70.0,
+  "temp_f": 40.8,
+  "surface_pressure_hpa": 1000.7,
+  "cloud_cover_pct": 66.0,
+  "wind_mph": 1.3,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 8,
-    "wind": 3
+    "wind": 6
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Partly cloudy skies are mildly favorable"
   ],
-  "negative_factors": [
-    "Dead-calm water is less favorable than a light ripple"
-  ],
+  "negative_factors": [],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
