@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T10:35:44-08:00",
+  "timestamp": "2026-11-30T10:47:35-08:00",
   "score": 65,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -12,17 +12,17 @@
     "type": "moonset",
     "time": "2026-11-30T12:28:57-08:00"
   },
-  "pressure_trend_hpa": -0.2,
+  "pressure_trend_hpa": -0.1,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 55.4,
-  "temp_f": 49.9,
-  "surface_pressure_hpa": 982.5,
+  "moon_illumination_pct": 55.3,
+  "temp_f": 50.8,
+  "surface_pressure_hpa": 982.6,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 11.0,
-  "precip_in": 0.004,
+  "wind_mph": 14.8,
+  "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
@@ -37,18 +37,13 @@
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~50\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~51\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
-    "method_lean": "Fly fishing",
-    "method_reason": "calm-ish water and a trout bite suit fly presentations",
+    "method_lean": "Spin fishing",
+    "method_reason": "wind makes fly casting tough and rewards covering water",
     "fly_options": [
-      {
-        "name": "Dry flies (caddis / mayfly)",
-        "why": "trout rise to the evening hatch in low light",
-        "hot": true
-      },
       {
         "name": "Woolly Buggers / leeches (slow strip)",
         "why": "all-purpose in low light, wind, or stained water \u2014 both species",
@@ -57,7 +52,7 @@
       {
         "name": "Streamers (sculpin / baitfish)",
         "why": "active fish chasing bait; strip on a sink-tip",
-        "hot": false
+        "hot": true
       }
     ],
     "spin_options": [
@@ -73,7 +68,7 @@
       }
     ],
     "season_note": "Fall: both species feed up on baitfish \u2014 bigger streamers/swimbaits shine.",
-    "summary": "Rainbow trout \u00b7 Shoreline & shallow cover \u00b7 Shallow \u2014 top ~0\u20138 ft \u00b7 lean fly fishing"
+    "summary": "Rainbow trout \u00b7 Shoreline & shallow cover \u00b7 Shallow \u2014 top ~0\u20138 ft \u00b7 lean spin fishing"
   },
   "notification": {
     "fired": false,
