@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-30T04:47:50-08:00",
-  "score": 89,
+  "timestamp": "2026-11-30T05:07:23-08:00",
+  "score": 86,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~2 hours.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~1.5 hours.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-11-30T05:38:53-08:00"
@@ -12,22 +12,22 @@
     "type": "moonset",
     "time": "2026-11-30T12:28:57-08:00"
   },
-  "pressure_trend_hpa": -2.7,
+  "pressure_trend_hpa": -2.5,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 58.1,
-  "temp_f": 44.3,
-  "surface_pressure_hpa": 985.0,
+  "moon_illumination_pct": 57.9,
+  "temp_f": 44.7,
+  "surface_pressure_hpa": 984.6,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 1.1,
-  "precip_in": 0.012,
+  "wind_mph": 0.7,
+  "precip_in": 0.02,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 12,
-    "wind": 6,
+    "wind": 3,
     "solunar_major": 18
   },
   "positive_factors": [
@@ -35,11 +35,13 @@
     "Overcast skies have a favorable impact on biting activity",
     "Solunar major period active (moon overhead/underfoot)"
   ],
-  "negative_factors": [],
+  "negative_factors": [
+    "Dead-calm water is less favorable than a light ripple"
+  ],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~44\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~45\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
@@ -79,7 +81,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "transit@2026-11-30T05:38:53-08:00",
