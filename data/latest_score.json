@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-30T15:17:33-08:00",
-  "score": 50,
-  "tier": "Fair",
-  "species_note": "Rainbow trout \u2014 fair conditions",
-  "message": "Fair trout conditions right now. Could go either way.",
+  "timestamp": "2026-11-30T15:33:52-08:00",
+  "score": 62,
+  "tier": "Good",
+  "species_note": "Rainbow trout \u2014 dawn/dusk window",
+  "message": "Good trout conditions during the low-light window. Good time to fish.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-11-30T18:02:40-08:00"
@@ -12,33 +12,35 @@
     "type": "moonrise",
     "time": "2026-11-30T23:49:22-08:00"
   },
-  "pressure_trend_hpa": 3.0,
+  "pressure_trend_hpa": 2.9,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
-  "in_dawn_dusk": false,
-  "moon_illumination_pct": 53.3,
-  "temp_f": 51.2,
+  "in_dawn_dusk": true,
+  "moon_illumination_pct": 53.1,
+  "temp_f": 51.0,
   "surface_pressure_hpa": 985.5,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 17.9,
+  "wind_mph": 17.7,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
     "cloud_cover": 12,
     "wind": -8,
+    "dawn_dusk": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
     "Overcast skies have a favorable impact on biting activity",
+    "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
   "negative_factors": [
     "Strong winds make conditions tougher"
   ],
-  "light_phase": "day",
+  "light_phase": "dawn_dusk",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~51\u00b0F favors trout; bass sluggish",
