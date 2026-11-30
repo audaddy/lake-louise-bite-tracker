@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T01:47:43-08:00",
-  "score": 65,
+  "timestamp": "2026-11-30T02:07:40-08:00",
+  "score": 71,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -12,30 +12,28 @@
     "type": "moonset",
     "time": "2026-11-30T12:28:57-08:00"
   },
-  "pressure_trend_hpa": -1.6,
+  "pressure_trend_hpa": -2.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 59.4,
-  "temp_f": 41.9,
-  "surface_pressure_hpa": 987.7,
-  "cloud_cover_pct": 11.0,
-  "wind_mph": 3.5,
+  "moon_illumination_pct": 59.3,
+  "temp_f": 41.7,
+  "surface_pressure_hpa": 987.1,
+  "cloud_cover_pct": 100.0,
+  "wind_mph": 2.7,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
-    "cloud_cover": 0,
-    "wind": 12
+    "cloud_cover": 12,
+    "wind": 6
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
-    "A light breeze/ripple has a very favorable effect"
+    "Overcast skies have a favorable impact on biting activity"
   ],
-  "negative_factors": [
-    "Bright, clear skies can push fish deep and slow feeding"
-  ],
+  "negative_factors": [],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
@@ -79,10 +77,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": null,
-    "score_ge_70": false
+    "period_key": "highscore@2026-11-30T02",
+    "score_ge_70": true
   }
 }
