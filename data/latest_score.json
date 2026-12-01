@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-30T17:05:37-08:00",
-  "score": 65,
-  "tier": "Good",
-  "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~2 hours.",
+  "timestamp": "2026-11-30T17:31:10-08:00",
+  "score": 53,
+  "tier": "Fair",
+  "species_note": "Rainbow trout \u2014 fair conditions",
+  "message": "Fair trout conditions right now. Could go either way.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-11-30T18:02:40-08:00"
@@ -12,16 +12,16 @@
     "type": "moonrise",
     "time": "2026-11-30T23:49:22-08:00"
   },
-  "pressure_trend_hpa": 5.3,
+  "pressure_trend_hpa": 4.3,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
-  "in_dawn_dusk": true,
-  "moon_illumination_pct": 52.4,
-  "temp_f": 50.1,
-  "surface_pressure_hpa": 989.4,
+  "in_dawn_dusk": false,
+  "moon_illumination_pct": 52.2,
+  "temp_f": 50.4,
+  "surface_pressure_hpa": 990.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 19.3,
+  "wind_mph": 18.1,
   "precip_in": 0.004,
   "score_breakdown": {
     "baseline": 35,
@@ -29,20 +29,18 @@
     "cloud_cover": 12,
     "wind": -8,
     "solunar_major": 18,
-    "dawn_dusk": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Overcast skies have a favorable impact on biting activity",
     "Solunar major period active (moon overhead/underfoot)",
-    "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
   "negative_factors": [
     "Sharply rising pressure tends to slow the bite",
     "Strong winds make conditions tougher"
   ],
-  "light_phase": "dawn_dusk",
+  "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~50\u00b0F favors trout; bass sluggish",
@@ -80,7 +78,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "underfoot@2026-11-30T18:02:40-08:00",
