@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-01T10:46:45-08:00",
-  "score": 46,
+  "timestamp": "2026-12-01T11:06:42-08:00",
+  "score": 50,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -17,24 +17,22 @@
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 44.4,
-  "temp_f": 49.1,
-  "surface_pressure_hpa": 1002.0,
-  "cloud_cover_pct": 15.0,
-  "wind_mph": 10.1,
+  "moon_illumination_pct": 44.3,
+  "temp_f": 48.7,
+  "surface_pressure_hpa": 1002.4,
+  "cloud_cover_pct": 36.0,
+  "wind_mph": 10.7,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
-    "cloud_cover": 0,
+    "cloud_cover": 4,
     "wind": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild"
   ],
-  "negative_factors": [
-    "Bright, clear skies can push fish deep and slow feeding"
-  ],
+  "negative_factors": [],
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
