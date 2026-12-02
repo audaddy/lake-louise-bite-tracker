@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T09:47:58-08:00",
-  "score": 53,
+  "timestamp": "2026-12-02T10:09:54-08:00",
+  "score": 57,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -12,33 +12,31 @@
     "type": "moonset",
     "time": "2026-12-02T13:03:35-08:00"
   },
-  "pressure_trend_hpa": -0.1,
+  "pressure_trend_hpa": -0.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 34.5,
-  "temp_f": 40.6,
-  "surface_pressure_hpa": 1007.0,
-  "cloud_cover_pct": 19.0,
+  "moon_illumination_pct": 34.4,
+  "temp_f": 41.6,
+  "surface_pressure_hpa": 1006.9,
+  "cloud_cover_pct": 24.0,
   "wind_mph": 2.9,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
-    "cloud_cover": 0,
+    "cloud_cover": 4,
     "wind": 6
   },
   "positive_factors": [
     "Stable atmospheric pressure is comfortable for fish"
   ],
-  "negative_factors": [
-    "Bright, clear skies can push fish deep and slow feeding"
-  ],
+  "negative_factors": [],
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~42\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
