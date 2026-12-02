@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T06:42:06-08:00",
+  "timestamp": "2026-12-02T06:52:57-08:00",
   "score": 100,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
@@ -12,16 +12,16 @@
     "type": "moonset",
     "time": "2026-12-02T13:03:35-08:00"
   },
-  "pressure_trend_hpa": 0.4,
+  "pressure_trend_hpa": 0.6,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": true,
-  "moon_illumination_pct": 35.8,
-  "temp_f": 35.5,
-  "surface_pressure_hpa": 1006.9,
+  "moon_illumination_pct": 35.7,
+  "temp_f": 35.4,
+  "surface_pressure_hpa": 1007.1,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 3.6,
+  "wind_mph": 3.2,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
@@ -42,7 +42,7 @@
   "light_phase": "dawn_dusk",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~36\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~35\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
