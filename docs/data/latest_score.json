@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T13:47:40-08:00",
-  "score": 68,
+  "timestamp": "2026-12-03T14:23:04-08:00",
+  "score": 64,
   "tier": "Good",
-  "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~3 min.",
+  "species_note": "Rainbow trout \u2014 good window",
+  "message": "Good conditions for trout right now. Worth a cast.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-03T20:15:31-08:00"
@@ -12,28 +12,27 @@
     "type": "moonrise",
     "time": "2026-12-04T03:26:05-08:00"
   },
-  "pressure_trend_hpa": 2.6,
+  "pressure_trend_hpa": 2.2,
   "species": "trout",
   "in_major_period": false,
-  "in_minor_period": true,
+  "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 23.6,
-  "temp_f": 45.9,
-  "surface_pressure_hpa": 1002.4,
+  "moon_illumination_pct": 23.4,
+  "temp_f": 46.1,
+  "surface_pressure_hpa": 1002.7,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 2.7,
-  "precip_in": 0.004,
+  "wind_mph": 3.7,
+  "precip_in": 0.008,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
     "cloud_cover": 12,
-    "wind": 6,
-    "solunar_minor": 10
+    "wind": 12
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
     "Overcast skies have a favorable impact on biting activity",
-    "Solunar minor period active (moonrise/moonset)"
+    "A light breeze/ripple has a very favorable effect"
   ],
   "negative_factors": [],
   "light_phase": "day",
@@ -82,7 +81,7 @@
     "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
-    "period_key": "moonset@2026-12-03T13:20:15-08:00",
+    "period_key": null,
     "score_ge_70": false
   }
 }
