@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T09:47:28-08:00",
-    "score": 68,
-    "tier": "Good",
-    "pressure": 1006.2,
-    "temp_f": 52.5
-  },
-  {
     "timestamp": "2026-11-26T10:07:23-08:00",
     "score": 75,
     "tier": "Good",
@@ -3498,5 +3491,12 @@
     "tier": "Excellent",
     "pressure": 999.3,
     "temp_f": 42.2
+  },
+  {
+    "timestamp": "2026-12-03T02:08:55-08:00",
+    "score": 78,
+    "tier": "Good",
+    "pressure": 999.4,
+    "temp_f": 42.5
   }
 ]
