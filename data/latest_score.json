@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T06:51:44-08:00",
-  "score": 77,
-  "tier": "Good",
-  "species_note": "Rainbow trout \u2014 dawn/dusk window",
-  "message": "Good trout conditions during the low-light window. Good time to fish.",
+  "timestamp": "2026-12-03T07:07:41-08:00",
+  "score": 95,
+  "tier": "Excellent",
+  "species_note": "Rainbow trout biting",
+  "message": "Excellent trout window right now \u2014 biting for the next ~2 hours.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-03T07:53:42-08:00"
@@ -12,27 +12,29 @@
     "type": "moonset",
     "time": "2026-12-03T13:20:15-08:00"
   },
-  "pressure_trend_hpa": 0.1,
+  "pressure_trend_hpa": 0.3,
   "species": "trout",
-  "in_major_period": false,
+  "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": true,
-  "moon_illumination_pct": 26.2,
+  "moon_illumination_pct": 26.1,
   "temp_f": 42.8,
-  "surface_pressure_hpa": 998.9,
+  "surface_pressure_hpa": 999.1,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 1.6,
-  "precip_in": 0.02,
+  "wind_mph": 1.4,
+  "precip_in": 0.016,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
     "cloud_cover": 12,
     "wind": 6,
+    "solunar_major": 18,
     "dawn_dusk": 12
   },
   "positive_factors": [
     "Stable atmospheric pressure is comfortable for fish",
     "Overcast skies have a favorable impact on biting activity",
+    "Solunar major period active (moon overhead/underfoot)",
     "Low-light dawn/dusk window \u2014 prime feeding time"
   ],
   "negative_factors": [],
@@ -79,10 +81,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-03T06",
+    "period_key": "transit@2026-12-03T07:53:42-08:00",
     "score_ge_70": true
   }
 }
