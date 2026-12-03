@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T13:20:34-08:00",
-  "score": 65,
+  "timestamp": "2026-12-03T13:35:42-08:00",
+  "score": 68,
   "tier": "Good",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~30 min.",
+  "message": "Good trout window right now \u2014 biting for the next ~15 min.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-03T20:15:31-08:00"
@@ -12,22 +12,22 @@
     "type": "moonrise",
     "time": "2026-12-04T03:26:05-08:00"
   },
-  "pressure_trend_hpa": 2.0,
+  "pressure_trend_hpa": 2.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 23.8,
-  "temp_f": 46.5,
-  "surface_pressure_hpa": 1001.7,
+  "moon_illumination_pct": 23.7,
+  "temp_f": 45.8,
+  "surface_pressure_hpa": 1002.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 0.4,
+  "wind_mph": 2.1,
   "precip_in": 0.004,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
     "cloud_cover": 12,
-    "wind": 3,
+    "wind": 6,
     "solunar_minor": 10
   },
   "positive_factors": [
@@ -35,9 +35,7 @@
     "Overcast skies have a favorable impact on biting activity",
     "Solunar minor period active (moonrise/moonset)"
   ],
-  "negative_factors": [
-    "Dead-calm water is less favorable than a light ripple"
-  ],
+  "negative_factors": [],
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
