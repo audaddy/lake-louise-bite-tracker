@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-04T04:09:27-08:00",
-  "score": 64,
-  "tier": "Good",
-  "species_note": "Rainbow trout \u2014 good window",
-  "message": "Good conditions for trout right now. Worth a cast.",
+  "timestamp": "2026-12-04T04:24:02-08:00",
+  "score": 58,
+  "tier": "Fair",
+  "species_note": "Rainbow trout \u2014 fair conditions",
+  "message": "Fair trout conditions right now. Could go either way.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-04T08:37:34-08:00"
@@ -12,27 +12,26 @@
     "type": "moonset",
     "time": "2026-12-04T13:38:16-08:00"
   },
-  "pressure_trend_hpa": 1.1,
+  "pressure_trend_hpa": 1.0,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 18.7,
-  "temp_f": 41.8,
-  "surface_pressure_hpa": 1011.6,
-  "cloud_cover_pct": 100.0,
-  "wind_mph": 3.1,
+  "moon_illumination_pct": 18.6,
+  "temp_f": 41.7,
+  "surface_pressure_hpa": 1011.7,
+  "cloud_cover_pct": 88.0,
+  "wind_mph": 2.9,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
     "cloud_cover": 12,
-    "wind": 12
+    "wind": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
-    "Overcast skies have a favorable impact on biting activity",
-    "A light breeze/ripple has a very favorable effect"
+    "Overcast skies have a favorable impact on biting activity"
   ],
   "negative_factors": [],
   "light_phase": "night",
