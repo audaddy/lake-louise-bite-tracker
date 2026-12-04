@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-03T17:46:19-08:00",
-  "score": 50,
+  "timestamp": "2026-12-03T18:10:26-08:00",
+  "score": 49,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -12,34 +12,37 @@
     "type": "moonrise",
     "time": "2026-12-04T03:26:05-08:00"
   },
-  "pressure_trend_hpa": 2.9,
+  "pressure_trend_hpa": 3.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 22.2,
-  "temp_f": 45.7,
-  "surface_pressure_hpa": 1005.4,
-  "cloud_cover_pct": 38.0,
-  "wind_mph": 2.9,
+  "moon_illumination_pct": 22.0,
+  "temp_f": 45.8,
+  "surface_pressure_hpa": 1006.0,
+  "cloud_cover_pct": 100.0,
+  "wind_mph": 3.7,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 5,
-    "cloud_cover": 4,
-    "wind": 6
+    "pressure": -10,
+    "cloud_cover": 12,
+    "wind": 12
   },
   "positive_factors": [
-    "Slightly rising pressure \u2014 neutral to mild"
+    "Overcast skies have a favorable impact on biting activity",
+    "A light breeze/ripple has a very favorable effect"
   ],
-  "negative_factors": [],
+  "negative_factors": [
+    "Sharply rising pressure tends to slow the bite"
+  ],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~46\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
-    "depth": "Shallow \u2014 top ~0\u20138 ft",
+    "depth": "Shallow \u2014 top ~0\u20138 ft (fish tight and slow it down \u2014 pressure rising)",
     "method_lean": "Fly fishing",
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
     "fly_options": [
@@ -60,6 +63,11 @@
       }
     ],
     "spin_options": [
+      {
+        "name": "Spinners / spinnerbaits",
+        "why": "chop or cloud cover \u2014 cover water at mid-depth",
+        "hot": true
+      },
       {
         "name": "Inline spinners / small spoons",
         "why": "steady trout producer at mid-depth",
