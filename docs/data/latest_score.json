@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T19:21:21-08:00",
-  "score": 67,
+  "timestamp": "2026-12-03T19:34:43-08:00",
+  "score": 61,
   "tier": "Good",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~2 hours.",
+  "message": "Good trout window right now \u2014 biting for the next ~1.5 hours.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-03T20:15:31-08:00"
@@ -12,27 +12,26 @@
     "type": "moonrise",
     "time": "2026-12-04T03:26:05-08:00"
   },
-  "pressure_trend_hpa": 3.5,
+  "pressure_trend_hpa": 3.6,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 21.6,
-  "temp_f": 42.2,
-  "surface_pressure_hpa": 1007.2,
+  "temp_f": 42.0,
+  "surface_pressure_hpa": 1007.3,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 3.6,
+  "wind_mph": 2.4,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": -10,
     "cloud_cover": 12,
-    "wind": 12,
+    "wind": 6,
     "solunar_major": 18
   },
   "positive_factors": [
     "Overcast skies have a favorable impact on biting activity",
-    "A light breeze/ripple has a very favorable effect",
     "Solunar major period active (moon overhead/underfoot)"
   ],
   "negative_factors": [
@@ -81,7 +80,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "underfoot@2026-12-03T20:15:31-08:00",
