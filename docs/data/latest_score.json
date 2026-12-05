@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-05T04:47:48-08:00",
-  "score": 73,
+  "timestamp": "2026-12-05T05:05:16-08:00",
+  "score": 69,
   "tier": "Good",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~19 min.",
+  "message": "Good trout window right now \u2014 biting for the next ~2 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-05T09:22:44-08:00"
@@ -12,21 +12,21 @@
     "type": "moonset",
     "time": "2026-12-05T13:59:04-08:00"
   },
-  "pressure_trend_hpa": 0.0,
+  "pressure_trend_hpa": -0.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 11.4,
+  "moon_illumination_pct": 11.3,
   "temp_f": 40.1,
   "surface_pressure_hpa": 1019.1,
-  "cloud_cover_pct": 23.0,
+  "cloud_cover_pct": 18.0,
   "wind_mph": 3.7,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
-    "cloud_cover": 4,
+    "cloud_cover": 0,
     "wind": 12,
     "solunar_minor": 10
   },
@@ -35,7 +35,9 @@
     "A light breeze/ripple has a very favorable effect",
     "Solunar minor period active (moonrise/moonset)"
   ],
-  "negative_factors": [],
+  "negative_factors": [
+    "Bright, clear skies can push fish deep and slow feeding"
+  ],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
@@ -83,6 +85,6 @@
   },
   "last_notified": {
     "period_key": "moonrise@2026-12-05T04:37:11-08:00",
-    "score_ge_70": true
+    "score_ge_70": false
   }
 }
