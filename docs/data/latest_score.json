@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-06T06:17:29-08:00",
+  "timestamp": "2026-12-06T06:33:11-08:00",
   "score": 65,
   "tier": "Good",
-  "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~0 min.",
+  "species_note": "Rainbow trout \u2014 good window",
+  "message": "Good conditions for trout right now. Worth a cast.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-06T10:09:51-08:00"
@@ -12,36 +12,32 @@
     "type": "moonset",
     "time": "2026-12-06T14:24:26-08:00"
   },
-  "pressure_trend_hpa": 1.2,
+  "pressure_trend_hpa": 0.3,
   "species": "trout",
   "in_major_period": false,
-  "in_minor_period": true,
+  "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 5.7,
-  "temp_f": 41.1,
-  "surface_pressure_hpa": 1016.6,
+  "moon_illumination_pct": 5.6,
+  "temp_f": 38.8,
+  "surface_pressure_hpa": 1016.5,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 0.8,
+  "wind_mph": 2.5,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 5,
+    "pressure": 12,
     "cloud_cover": 12,
-    "wind": 3,
-    "solunar_minor": 10
+    "wind": 6
   },
   "positive_factors": [
-    "Slightly rising pressure \u2014 neutral to mild",
-    "Overcast skies have a favorable impact on biting activity",
-    "Solunar minor period active (moonrise/moonset)"
+    "Stable atmospheric pressure is comfortable for fish",
+    "Overcast skies have a favorable impact on biting activity"
   ],
-  "negative_factors": [
-    "Dead-calm water is less favorable than a light ripple"
-  ],
+  "negative_factors": [],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~39\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
@@ -84,7 +80,7 @@
     "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
-    "period_key": "moonrise@2026-12-06T05:47:57-08:00",
+    "period_key": null,
     "score_ge_70": false
   }
 }
