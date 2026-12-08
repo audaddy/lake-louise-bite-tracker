@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-08T06:33:58-08:00",
-  "score": 77,
-  "tier": "Good",
-  "species_note": "Rainbow trout \u2014 good window",
-  "message": "Good conditions for trout right now. Worth a cast.",
+  "timestamp": "2026-12-08T06:47:27-08:00",
+  "score": 89,
+  "tier": "Excellent",
+  "species_note": "Rainbow trout \u2014 dawn/dusk window",
+  "message": "Excellent trout conditions during the low-light window. Good time to fish.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-08T11:49:57-08:00"
@@ -12,40 +12,47 @@
     "type": "moonrise",
     "time": "2026-12-08T08:00:35-08:00"
   },
-  "pressure_trend_hpa": -1.4,
+  "pressure_trend_hpa": -1.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
-  "in_dawn_dusk": false,
+  "in_dawn_dusk": true,
   "moon_illumination_pct": 0.3,
-  "temp_f": 48.7,
-  "surface_pressure_hpa": 1014.1,
+  "temp_f": 48.4,
+  "surface_pressure_hpa": 1014.2,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 12.2,
+  "wind_mph": 10.4,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 12,
     "wind": 6,
+    "dawn_dusk": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Overcast skies have a favorable impact on biting activity",
+    "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
   "negative_factors": [],
-  "light_phase": "night",
+  "light_phase": "dawn_dusk",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~49\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~48\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
-    "method_lean": "Spin fishing",
-    "method_reason": "wind makes fly casting tough and rewards covering water",
+    "method_lean": "Fly fishing",
+    "method_reason": "calm-ish water and a trout bite suit fly presentations",
     "fly_options": [
+      {
+        "name": "Dry flies (caddis / mayfly)",
+        "why": "trout rise to the evening hatch in low light",
+        "hot": true
+      },
       {
         "name": "Woolly Buggers / leeches (slow strip)",
         "why": "all-purpose in low light, wind, or stained water \u2014 both species",
@@ -54,7 +61,7 @@
       {
         "name": "Streamers (sculpin / baitfish)",
         "why": "active fish chasing bait; strip on a sink-tip",
-        "hot": true
+        "hot": false
       }
     ],
     "spin_options": [
@@ -70,7 +77,7 @@
       }
     ],
     "season_note": "Winter: metabolism is low \u2014 fish deep, slow, and small.",
-    "summary": "Rainbow trout \u00b7 Shoreline & shallow cover \u00b7 Shallow \u2014 top ~0\u20138 ft \u00b7 lean spin fishing"
+    "summary": "Rainbow trout \u00b7 Shoreline & shallow cover \u00b7 Shallow \u2014 top ~0\u20138 ft \u00b7 lean fly fishing"
   },
   "notification": {
     "fired": false,
