@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-08T07:18:21-08:00",
-  "score": 95,
+  "timestamp": "2026-12-08T07:33:36-08:00",
+  "score": 100,
   "tier": "Excellent",
-  "species_note": "Rainbow trout \u2014 dawn/dusk window",
-  "message": "Excellent trout conditions during the low-light window. Good time to fish.",
+  "species_note": "Rainbow trout biting",
+  "message": "Excellent trout window right now \u2014 biting for the next ~57 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-08T11:49:57-08:00"
@@ -12,22 +12,23 @@
     "type": "moonrise",
     "time": "2026-12-08T08:00:35-08:00"
   },
-  "pressure_trend_hpa": -1.4,
+  "pressure_trend_hpa": -1.7,
   "species": "trout",
   "in_major_period": false,
-  "in_minor_period": false,
+  "in_minor_period": true,
   "in_dawn_dusk": true,
   "moon_illumination_pct": 0.3,
   "temp_f": 48.1,
-  "surface_pressure_hpa": 1013.8,
+  "surface_pressure_hpa": 1013.3,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 8.5,
+  "wind_mph": 8.4,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 12,
     "wind": 12,
+    "solunar_minor": 10,
     "dawn_dusk": 12,
     "moon_phase": 6
   },
@@ -35,6 +36,7 @@
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Overcast skies have a favorable impact on biting activity",
     "A light breeze/ripple has a very favorable effect",
+    "Solunar minor period active (moonrise/moonset)",
     "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
@@ -82,10 +84,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-08T07",
+    "period_key": "moonrise@2026-12-08T08:00:35-08:00",
     "score_ge_70": true
   }
 }
