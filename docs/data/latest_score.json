@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T23:37:17-08:00",
-  "score": 88,
+  "timestamp": "2026-12-08T23:48:13-08:00",
+  "score": 95,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
   "message": "Excellent trout window right now \u2014 biting for the next ~1.5 hours.",
@@ -12,7 +12,7 @@
     "type": "moonrise",
     "time": "2026-12-09T08:56:17-08:00"
   },
-  "pressure_trend_hpa": 1.0,
+  "pressure_trend_hpa": 0.8,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
@@ -21,18 +21,18 @@
   "temp_f": 48.0,
   "surface_pressure_hpa": 1021.1,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 6.3,
+  "wind_mph": 6.0,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 5,
+    "pressure": 12,
     "cloud_cover": 12,
     "wind": 12,
     "solunar_major": 18,
     "moon_phase": 6
   },
   "positive_factors": [
-    "Slightly rising pressure \u2014 neutral to mild",
+    "Stable atmospheric pressure is comfortable for fish",
     "Overcast skies have a favorable impact on biting activity",
     "A light breeze/ripple has a very favorable effect",
     "Solunar major period active (moon overhead/underfoot)",
