@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T07:47:56-08:00",
+  "timestamp": "2026-12-09T08:08:30-08:00",
   "score": 100,
   "tier": "Excellent",
   "species_note": "Rainbow trout \u2014 dawn/dusk window",
@@ -12,17 +12,17 @@
     "type": "moonrise",
     "time": "2026-12-09T08:56:17-08:00"
   },
-  "pressure_trend_hpa": -3.8,
+  "pressure_trend_hpa": -3.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": true,
   "moon_illumination_pct": 0.5,
-  "temp_f": 47.7,
-  "surface_pressure_hpa": 1015.2,
+  "temp_f": 48.1,
+  "surface_pressure_hpa": 1016.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 3.6,
-  "precip_in": 0.024,
+  "wind_mph": 5.1,
+  "precip_in": 0.016,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 25,
@@ -43,8 +43,8 @@
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~48\u00b0F favors trout; bass sluggish",
-    "where": "Shoreline & shallow cover",
-    "where_reason": "fish push shallow toward the bank in low light / cool water",
+    "where": "Shoreline & shallow cover \u2014 favor the windward shore",
+    "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
     "method_lean": "Fly fishing",
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
@@ -82,10 +82,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-09T07",
+    "period_key": "highscore@2026-12-09T08",
     "score_ge_70": true
   }
 }
