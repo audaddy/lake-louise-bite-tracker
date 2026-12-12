@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-12T02:06:13-08:00",
-  "score": 71,
-  "tier": "Good",
+  "timestamp": "2026-12-12T02:19:17-08:00",
+  "score": 83,
+  "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~1.5 hours.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~1.5 hours.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-12T02:45:14-08:00"
@@ -18,25 +18,24 @@
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 10.0,
-  "temp_f": 37.5,
-  "surface_pressure_hpa": 1017.9,
-  "cloud_cover_pct": 5.0,
-  "wind_mph": 2.6,
+  "temp_f": 37.7,
+  "surface_pressure_hpa": 1018.0,
+  "cloud_cover_pct": 100.0,
+  "wind_mph": 2.5,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
-    "cloud_cover": 0,
+    "cloud_cover": 12,
     "wind": 6,
     "solunar_major": 18
   },
   "positive_factors": [
     "Stable atmospheric pressure is comfortable for fish",
+    "Overcast skies have a favorable impact on biting activity",
     "Solunar major period active (moon overhead/underfoot)"
   ],
-  "negative_factors": [
-    "Bright, clear skies can push fish deep and slow feeding"
-  ],
+  "negative_factors": [],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
@@ -64,6 +63,11 @@
       }
     ],
     "spin_options": [
+      {
+        "name": "Spinners / spinnerbaits",
+        "why": "chop or cloud cover \u2014 cover water at mid-depth",
+        "hot": true
+      },
       {
         "name": "Inline spinners / small spoons",
         "why": "steady trout producer at mid-depth",
