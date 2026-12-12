@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-12T10:22:35-08:00",
+  "timestamp": "2026-12-12T10:37:31-08:00",
   "score": 75,
   "tier": "Good",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~54 min.",
+  "message": "Good trout window right now \u2014 biting for the next ~39 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-12T15:08:20-08:00"
@@ -12,15 +12,15 @@
     "type": "moonrise",
     "time": "2026-12-12T10:46:11-08:00"
   },
-  "pressure_trend_hpa": 0.7,
+  "pressure_trend_hpa": 0.6,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 12.0,
-  "temp_f": 39.2,
-  "surface_pressure_hpa": 1020.1,
-  "cloud_cover_pct": 92.0,
+  "temp_f": 39.8,
+  "surface_pressure_hpa": 1020.0,
+  "cloud_cover_pct": 94.0,
   "wind_mph": 1.1,
   "precip_in": 0.0,
   "score_breakdown": {
@@ -39,7 +39,7 @@
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~39\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~40\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
@@ -79,7 +79,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "moonrise@2026-12-12T10:46:11-08:00",
