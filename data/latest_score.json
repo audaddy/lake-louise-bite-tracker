@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T02:48:11-08:00",
+  "timestamp": "2026-12-13T03:06:05-08:00",
   "score": 96,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
@@ -12,16 +12,16 @@
     "type": "moonrise",
     "time": "2026-12-13T11:08:41-08:00"
   },
-  "pressure_trend_hpa": -3.4,
+  "pressure_trend_hpa": -3.5,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 16.5,
-  "temp_f": 42.4,
-  "surface_pressure_hpa": 1013.8,
+  "moon_illumination_pct": 16.6,
+  "temp_f": 42.5,
+  "surface_pressure_hpa": 1013.5,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 11.4,
+  "wind_mph": 12.0,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
