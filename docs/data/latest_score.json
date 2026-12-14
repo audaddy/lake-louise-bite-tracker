@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-14T15:19:24-08:00",
-  "score": 84,
+  "timestamp": "2026-12-14T15:33:47-08:00",
+  "score": 89,
   "tier": "Excellent",
-  "species_note": "Rainbow trout \u2014 excellent window",
-  "message": "Excellent conditions for trout right now. Worth a cast.",
+  "species_note": "Rainbow trout \u2014 dawn/dusk window",
+  "message": "Excellent trout conditions during the low-light window. Good time to fish.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-14T16:35:25-08:00"
@@ -12,30 +12,32 @@
     "type": "moonset",
     "time": "2026-12-14T21:54:04-08:00"
   },
-  "pressure_trend_hpa": -3.1,
+  "pressure_trend_hpa": -2.3,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
-  "in_dawn_dusk": false,
-  "moon_illumination_pct": 28.5,
-  "temp_f": 49.8,
-  "surface_pressure_hpa": 1010.1,
+  "in_dawn_dusk": true,
+  "moon_illumination_pct": 28.6,
+  "temp_f": 49.7,
+  "surface_pressure_hpa": 1010.5,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 8.2,
-  "precip_in": 0.0,
+  "wind_mph": 9.3,
+  "precip_in": 0.008,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 25,
+    "pressure": 18,
     "cloud_cover": 12,
-    "wind": 12
+    "wind": 12,
+    "dawn_dusk": 12
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Overcast skies have a favorable impact on biting activity",
-    "A light breeze/ripple has a very favorable effect"
+    "A light breeze/ripple has a very favorable effect",
+    "Low-light dawn/dusk window \u2014 prime feeding time"
   ],
   "negative_factors": [],
-  "light_phase": "day",
+  "light_phase": "dawn_dusk",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~50\u00b0F favors trout; bass sluggish",
