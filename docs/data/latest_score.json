@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-14T11:05:54-08:00",
-  "score": 75,
-  "tier": "Good",
+  "timestamp": "2026-12-14T11:17:45-08:00",
+  "score": 81,
+  "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~52 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~40 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-14T16:35:25-08:00"
@@ -12,27 +12,28 @@
     "type": "moonrise",
     "time": "2026-12-14T11:27:26-08:00"
   },
-  "pressure_trend_hpa": -0.6,
+  "pressure_trend_hpa": -0.7,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 27.0,
-  "temp_f": 49.3,
-  "surface_pressure_hpa": 1014.3,
+  "temp_f": 49.4,
+  "surface_pressure_hpa": 1014.2,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 10.1,
+  "wind_mph": 9.8,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
     "cloud_cover": 12,
-    "wind": 6,
+    "wind": 12,
     "solunar_minor": 10
   },
   "positive_factors": [
     "Stable atmospheric pressure is comfortable for fish",
     "Overcast skies have a favorable impact on biting activity",
+    "A light breeze/ripple has a very favorable effect",
     "Solunar minor period active (moonrise/moonset)"
   ],
   "negative_factors": [],
@@ -79,7 +80,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "moonrise@2026-12-14T11:27:26-08:00",
