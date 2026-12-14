@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T17:41:18-08:00",
+  "timestamp": "2026-12-13T17:52:44-08:00",
   "score": 64,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -21,7 +21,7 @@
   "temp_f": 44.4,
   "surface_pressure_hpa": 1015.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 4.4,
+  "wind_mph": 4.8,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
