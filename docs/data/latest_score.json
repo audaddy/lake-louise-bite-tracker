@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-14T07:36:19-08:00",
-  "score": 83,
-  "tier": "Excellent",
+  "timestamp": "2026-12-14T07:47:45-08:00",
+  "score": 77,
+  "tier": "Good",
   "species_note": "Rainbow trout \u2014 dawn/dusk window",
-  "message": "Excellent trout conditions during the low-light window. Good time to fish.",
+  "message": "Good trout conditions during the low-light window. Good time to fish.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-14T16:35:25-08:00"
@@ -12,26 +12,26 @@
     "type": "moonrise",
     "time": "2026-12-14T11:27:26-08:00"
   },
-  "pressure_trend_hpa": -1.2,
+  "pressure_trend_hpa": -0.9,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": true,
-  "moon_illumination_pct": 25.7,
-  "temp_f": 48.7,
-  "surface_pressure_hpa": 1015.2,
+  "moon_illumination_pct": 25.8,
+  "temp_f": 48.8,
+  "surface_pressure_hpa": 1015.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 11.7,
+  "wind_mph": 11.9,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 18,
+    "pressure": 12,
     "cloud_cover": 12,
     "wind": 6,
     "dawn_dusk": 12
   },
   "positive_factors": [
-    "Falling barometric pressure \u2014 fish often feed ahead of a front",
+    "Stable atmospheric pressure is comfortable for fish",
     "Overcast skies have a favorable impact on biting activity",
     "Low-light dawn/dusk window \u2014 prime feeding time"
   ],
