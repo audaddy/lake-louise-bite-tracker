@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T04:47:19-08:00",
+  "timestamp": "2026-12-19T05:04:41-08:00",
   "score": 71,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -17,12 +17,12 @@
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 73.5,
+  "moon_illumination_pct": 73.6,
   "temp_f": 42.0,
-  "surface_pressure_hpa": 1007.3,
+  "surface_pressure_hpa": 1007.2,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 5.4,
-  "precip_in": 0.024,
+  "wind_mph": 5.1,
+  "precip_in": 0.02,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
@@ -78,10 +78,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-19T04",
+    "period_key": "highscore@2026-12-19T05",
     "score_ge_70": true
   }
 }
