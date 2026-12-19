@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-18T19:47:30-08:00",
+  "timestamp": "2026-12-18T20:06:45-08:00",
   "score": 89,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~40 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~21 min.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-19T07:51:47-08:00"
@@ -17,11 +17,11 @@
   "in_major_period": true,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 69.8,
+  "moon_illumination_pct": 69.9,
   "temp_f": 45.0,
   "surface_pressure_hpa": 1007.6,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 6.8,
+  "wind_mph": 6.3,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
