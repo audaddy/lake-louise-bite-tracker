@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-20T08:47:30-08:00",
-  "score": 100,
+  "timestamp": "2026-12-20T09:06:54-08:00",
+  "score": 96,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~57 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~38 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-20T21:12:59-08:00"
@@ -12,33 +12,31 @@
     "type": "moonrise",
     "time": "2026-12-20T13:21:34-08:00"
   },
-  "pressure_trend_hpa": -4.6,
+  "pressure_trend_hpa": -3.5,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
-  "in_dawn_dusk": true,
-  "moon_illumination_pct": 84.1,
-  "temp_f": 37.8,
-  "surface_pressure_hpa": 994.4,
+  "in_dawn_dusk": false,
+  "moon_illumination_pct": 84.2,
+  "temp_f": 38.1,
+  "surface_pressure_hpa": 993.9,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 10.4,
-  "precip_in": 0.004,
+  "wind_mph": 10.3,
+  "precip_in": 0.008,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 25,
     "cloud_cover": 12,
     "wind": 6,
-    "solunar_major": 18,
-    "dawn_dusk": 12
+    "solunar_major": 18
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Overcast skies have a favorable impact on biting activity",
-    "Solunar major period active (moon overhead/underfoot)",
-    "Low-light dawn/dusk window \u2014 prime feeding time"
+    "Solunar major period active (moon overhead/underfoot)"
   ],
   "negative_factors": [],
-  "light_phase": "dawn_dusk",
+  "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~38\u00b0F favors trout; bass sluggish",
