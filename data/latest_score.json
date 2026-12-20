@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T09:48:21-08:00",
+  "timestamp": "2026-12-20T10:06:31-08:00",
   "score": 78,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -12,17 +12,17 @@
     "type": "moonrise",
     "time": "2026-12-20T13:21:34-08:00"
   },
-  "pressure_trend_hpa": -4.7,
+  "pressure_trend_hpa": -5.1,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 84.5,
-  "temp_f": 38.7,
-  "surface_pressure_hpa": 992.8,
+  "moon_illumination_pct": 84.6,
+  "temp_f": 38.5,
+  "surface_pressure_hpa": 992.3,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 11.2,
-  "precip_in": 0.012,
+  "wind_mph": 11.6,
+  "precip_in": 0.016,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 25,
@@ -37,7 +37,7 @@
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~39\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~38\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
@@ -80,7 +80,7 @@
     "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-20T09",
+    "period_key": "highscore@2026-12-20T10",
     "score_ge_70": true
   }
 }
