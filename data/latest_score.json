@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T22:13:41-08:00",
+  "timestamp": "2026-12-20T22:38:42-08:00",
   "score": 49,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
@@ -12,16 +12,16 @@
     "type": "moonset",
     "time": "2026-12-21T05:20:44-08:00"
   },
-  "pressure_trend_hpa": 4.5,
+  "pressure_trend_hpa": 5.3,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 88.6,
-  "temp_f": 32.9,
-  "surface_pressure_hpa": 981.4,
+  "moon_illumination_pct": 88.7,
+  "temp_f": 33.2,
+  "surface_pressure_hpa": 982.6,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 9.4,
+  "wind_mph": 6.0,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
