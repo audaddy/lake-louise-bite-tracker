@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T03:33:19-08:00",
+  "timestamp": "2026-12-21T03:47:24-08:00",
   "score": 39,
   "tier": "Slow",
   "species_note": "Rainbow trout \u2014 slow",
@@ -12,16 +12,16 @@
     "type": "moonset",
     "time": "2026-12-21T05:20:44-08:00"
   },
-  "pressure_trend_hpa": 3.8,
+  "pressure_trend_hpa": 4.1,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 90.2,
   "temp_f": 34.6,
-  "surface_pressure_hpa": 991.7,
-  "cloud_cover_pct": 40.0,
-  "wind_mph": 11.0,
+  "surface_pressure_hpa": 992.0,
+  "cloud_cover_pct": 65.0,
+  "wind_mph": 11.2,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
