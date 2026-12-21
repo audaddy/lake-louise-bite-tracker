@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-21T04:08:29-08:00",
-  "score": 49,
+  "timestamp": "2026-12-21T04:22:31-08:00",
+  "score": 43,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -17,21 +17,20 @@
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 90.3,
-  "temp_f": 34.5,
-  "surface_pressure_hpa": 992.2,
-  "cloud_cover_pct": 84.0,
-  "wind_mph": 9.8,
+  "moon_illumination_pct": 90.4,
+  "temp_f": 33.8,
+  "surface_pressure_hpa": 992.4,
+  "cloud_cover_pct": 93.0,
+  "wind_mph": 10.3,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": -10,
     "cloud_cover": 12,
-    "wind": 12
+    "wind": 6
   },
   "positive_factors": [
-    "Overcast skies have a favorable impact on biting activity",
-    "A light breeze/ripple has a very favorable effect"
+    "Overcast skies have a favorable impact on biting activity"
   ],
   "negative_factors": [
     "Sharply rising pressure tends to slow the bite"
