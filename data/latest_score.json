@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-22T15:05:42-08:00",
+  "timestamp": "2026-12-22T15:17:28-08:00",
   "score": 81,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~13 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~1 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-22T23:20:53-08:00"
@@ -12,16 +12,16 @@
     "type": "moonset",
     "time": "2026-12-23T07:55:26-08:00"
   },
-  "pressure_trend_hpa": 0.4,
+  "pressure_trend_hpa": 0.5,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 98.0,
-  "temp_f": 36.1,
-  "surface_pressure_hpa": 1014.7,
-  "cloud_cover_pct": 80.0,
-  "wind_mph": 2.3,
+  "temp_f": 36.4,
+  "surface_pressure_hpa": 1014.9,
+  "cloud_cover_pct": 74.0,
+  "wind_mph": 2.1,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
@@ -49,11 +49,6 @@
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
     "fly_options": [
       {
-        "name": "Dry flies (caddis / mayfly)",
-        "why": "trout rise to the evening hatch in low light",
-        "hot": true
-      },
-      {
         "name": "Woolly Buggers / leeches (slow strip)",
         "why": "all-purpose in low light, wind, or stained water \u2014 both species",
         "hot": true
@@ -61,6 +56,11 @@
       {
         "name": "Streamers (sculpin / baitfish)",
         "why": "active fish chasing bait; strip on a sink-tip",
+        "hot": true
+      },
+      {
+        "name": "Nymphs (pheasant tail, hare's ear) under an indicator",
+        "why": "subsurface when nothing's rising / bright midday",
         "hot": false
       }
     ],
