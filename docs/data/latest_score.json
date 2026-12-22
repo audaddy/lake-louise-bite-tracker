@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-22T13:33:01-08:00",
-  "score": 71,
+  "timestamp": "2026-12-22T13:47:25-08:00",
+  "score": 67,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -18,21 +18,21 @@
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 97.8,
-  "temp_f": 36.1,
-  "surface_pressure_hpa": 1015.6,
-  "cloud_cover_pct": 81.0,
-  "wind_mph": 2.6,
+  "temp_f": 36.3,
+  "surface_pressure_hpa": 1015.8,
+  "cloud_cover_pct": 69.0,
+  "wind_mph": 2.5,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 12,
-    "cloud_cover": 12,
+    "cloud_cover": 8,
     "wind": 6,
     "moon_phase": 6
   },
   "positive_factors": [
     "Stable atmospheric pressure is comfortable for fish",
-    "Overcast skies have a favorable impact on biting activity",
+    "Partly cloudy skies are mildly favorable",
     "Moon phase is favorable"
   ],
   "negative_factors": [],
@@ -47,11 +47,6 @@
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
     "fly_options": [
       {
-        "name": "Dry flies (caddis / mayfly)",
-        "why": "trout rise to the evening hatch in low light",
-        "hot": true
-      },
-      {
         "name": "Woolly Buggers / leeches (slow strip)",
         "why": "all-purpose in low light, wind, or stained water \u2014 both species",
         "hot": true
@@ -59,6 +54,11 @@
       {
         "name": "Streamers (sculpin / baitfish)",
         "why": "active fish chasing bait; strip on a sink-tip",
+        "hot": true
+      },
+      {
+        "name": "Nymphs (pheasant tail, hare's ear) under an indicator",
+        "why": "subsurface when nothing's rising / bright midday",
         "hot": false
       }
     ],
@@ -82,7 +82,7 @@
     "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-22T13",
-    "score_ge_70": true
+    "period_key": null,
+    "score_ge_70": false
   }
 }
