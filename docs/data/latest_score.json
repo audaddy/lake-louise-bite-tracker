@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T02:47:29-08:00",
-  "score": 70,
+  "timestamp": "2026-12-24T03:05:24-08:00",
+  "score": 63,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -12,20 +12,20 @@
     "type": "moonset",
     "time": "2026-12-24T08:53:15-08:00"
   },
-  "pressure_trend_hpa": -3.2,
+  "pressure_trend_hpa": -2.4,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 99.7,
-  "temp_f": 45.0,
-  "surface_pressure_hpa": 999.6,
+  "temp_f": 44.9,
+  "surface_pressure_hpa": 999.4,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 17.5,
-  "precip_in": 0.0,
+  "wind_mph": 17.7,
+  "precip_in": 0.004,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 25,
+    "pressure": 18,
     "cloud_cover": 12,
     "wind": -8,
     "moon_phase": 6
@@ -79,7 +79,7 @@
     "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-24T02",
-    "score_ge_70": true
+    "period_key": null,
+    "score_ge_70": false
   }
 }
