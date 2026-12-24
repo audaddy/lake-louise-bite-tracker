@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T17:06:10-08:00",
-  "score": 89,
+  "timestamp": "2026-12-23T17:18:08-08:00",
+  "score": 95,
   "tier": "Excellent",
   "species_note": "Rainbow trout \u2014 dawn/dusk window",
   "message": "Excellent trout conditions during the low-light window. Good time to fish.",
@@ -18,22 +18,23 @@
   "in_minor_period": false,
   "in_dawn_dusk": true,
   "moon_illumination_pct": 99.9,
-  "temp_f": 43.3,
-  "surface_pressure_hpa": 1008.0,
+  "temp_f": 42.9,
+  "surface_pressure_hpa": 1007.9,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 11.2,
-  "precip_in": 0.004,
+  "wind_mph": 7.8,
+  "precip_in": 0.008,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 12,
-    "wind": 6,
+    "wind": 12,
     "dawn_dusk": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
     "Overcast skies have a favorable impact on biting activity",
+    "A light breeze/ripple has a very favorable effect",
     "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
@@ -81,7 +82,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "highscore@2026-12-23T17",
