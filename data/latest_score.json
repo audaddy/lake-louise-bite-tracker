@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:06:03-08:00",
+  "timestamp": "2026-12-23T21:17:30-08:00",
   "score": 83,
   "tier": "Excellent",
   "species_note": "Rainbow trout \u2014 excellent window",
@@ -12,14 +12,14 @@
     "type": "moonset",
     "time": "2026-12-24T08:53:15-08:00"
   },
-  "pressure_trend_hpa": -2.1,
+  "pressure_trend_hpa": -2.0,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 99.9,
-  "temp_f": 43.0,
-  "surface_pressure_hpa": 1005.2,
+  "temp_f": 43.1,
+  "surface_pressure_hpa": 1005.1,
   "cloud_cover_pct": 100.0,
   "wind_mph": 7.2,
   "precip_in": 0.008,
@@ -80,7 +80,7 @@
   },
   "notification": {
     "fired": false,
-    "status": "would notify, but NTFY_TOPIC is unset"
+    "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
     "period_key": "highscore@2026-12-23T21",
