@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-24T17:17:45-08:00",
-  "score": 88,
+  "timestamp": "2026-12-24T17:34:55-08:00",
+  "score": 80,
   "tier": "Excellent",
   "species_note": "Rainbow trout biting",
-  "message": "Excellent trout window right now \u2014 biting for the next ~29 min.",
+  "message": "Excellent trout window right now \u2014 biting for the next ~12 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-25T01:34:17-08:00"
@@ -16,32 +16,30 @@
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": true,
-  "in_dawn_dusk": true,
+  "in_dawn_dusk": false,
   "moon_illumination_pct": 98.4,
-  "temp_f": 41.4,
-  "surface_pressure_hpa": 999.9,
-  "cloud_cover_pct": 61.0,
-  "wind_mph": 5.1,
+  "temp_f": 41.1,
+  "surface_pressure_hpa": 1000.0,
+  "cloud_cover_pct": 75.0,
+  "wind_mph": 6.3,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
-    "cloud_cover": 8,
+    "cloud_cover": 12,
     "wind": 12,
     "solunar_minor": 10,
-    "dawn_dusk": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
-    "Partly cloudy skies are mildly favorable",
+    "Overcast skies have a favorable impact on biting activity",
     "A light breeze/ripple has a very favorable effect",
     "Solunar minor period active (moonrise/moonset)",
-    "Low-light dawn/dusk window \u2014 prime feeding time",
     "Moon phase is favorable"
   ],
   "negative_factors": [],
-  "light_phase": "dawn_dusk",
+  "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
     "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
