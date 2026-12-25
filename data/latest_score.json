@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-25T09:47:27-08:00",
-  "score": 72,
-  "tier": "Good",
-  "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~19 min.",
+  "timestamp": "2026-12-25T10:06:34-08:00",
+  "score": 58,
+  "tier": "Fair",
+  "species_note": "Rainbow trout \u2014 fair conditions",
+  "message": "Fair trout conditions right now. Could go either way.",
   "next_major_period": {
     "type": "underfoot",
     "time": "2026-12-25T14:05:16-08:00"
@@ -12,36 +12,36 @@
     "type": "moonrise",
     "time": "2026-12-25T18:44:05-08:00"
   },
-  "pressure_trend_hpa": 1.7,
+  "pressure_trend_hpa": 1.8,
   "species": "trout",
   "in_major_period": false,
-  "in_minor_period": true,
+  "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 95.7,
-  "temp_f": 43.4,
-  "surface_pressure_hpa": 1006.1,
-  "cloud_cover_pct": 35.0,
-  "wind_mph": 9.2,
+  "moon_illumination_pct": 95.6,
+  "temp_f": 44.3,
+  "surface_pressure_hpa": 1006.3,
+  "cloud_cover_pct": 18.0,
+  "wind_mph": 9.4,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
-    "cloud_cover": 4,
+    "cloud_cover": 0,
     "wind": 12,
-    "solunar_minor": 10,
     "moon_phase": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
     "A light breeze/ripple has a very favorable effect",
-    "Solunar minor period active (moonrise/moonset)",
     "Moon phase is favorable"
   ],
-  "negative_factors": [],
+  "negative_factors": [
+    "Bright, clear skies can push fish deep and slow feeding"
+  ],
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~43\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~44\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
@@ -89,7 +89,7 @@
     "status": "skipped (dedup or below threshold)"
   },
   "last_notified": {
-    "period_key": "moonset@2026-12-25T09:36:01-08:00",
-    "score_ge_70": true
+    "period_key": null,
+    "score_ge_70": false
   }
 }
