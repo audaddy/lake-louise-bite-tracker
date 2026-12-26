@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-26T15:17:46-08:00",
-  "score": 76,
+  "timestamp": "2026-12-26T15:32:55-08:00",
+  "score": 71,
   "tier": "Good",
   "species_note": "Rainbow trout biting",
-  "message": "Good trout window right now \u2014 biting for the next ~45 min.",
+  "message": "Good trout window right now \u2014 biting for the next ~30 min.",
   "next_major_period": {
     "type": "transit",
     "time": "2026-12-27T03:29:46-08:00"
@@ -12,37 +12,40 @@
     "type": "moonrise",
     "time": "2026-12-26T20:10:16-08:00"
   },
-  "pressure_trend_hpa": 2.7,
+  "pressure_trend_hpa": 3.2,
   "species": "trout",
   "in_major_period": true,
   "in_minor_period": false,
-  "in_dawn_dusk": false,
-  "moon_illumination_pct": 87.8,
-  "temp_f": 44.4,
-  "surface_pressure_hpa": 999.7,
-  "cloud_cover_pct": 87.0,
-  "wind_mph": 11.8,
+  "in_dawn_dusk": true,
+  "moon_illumination_pct": 87.7,
+  "temp_f": 45.0,
+  "surface_pressure_hpa": 1000.4,
+  "cloud_cover_pct": 35.0,
+  "wind_mph": 9.1,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
-    "pressure": 5,
-    "cloud_cover": 12,
-    "wind": 6,
-    "solunar_major": 18
+    "pressure": -10,
+    "cloud_cover": 4,
+    "wind": 12,
+    "solunar_major": 18,
+    "dawn_dusk": 12
   },
   "positive_factors": [
-    "Slightly rising pressure \u2014 neutral to mild",
-    "Overcast skies have a favorable impact on biting activity",
-    "Solunar major period active (moon overhead/underfoot)"
+    "A light breeze/ripple has a very favorable effect",
+    "Solunar major period active (moon overhead/underfoot)",
+    "Low-light dawn/dusk window \u2014 prime feeding time"
   ],
-  "negative_factors": [],
-  "light_phase": "day",
+  "negative_factors": [
+    "Sharply rising pressure tends to slow the bite"
+  ],
+  "light_phase": "dawn_dusk",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~44\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~45\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
-    "depth": "Shallow \u2014 top ~0\u20138 ft",
+    "depth": "Shallow \u2014 top ~0\u20138 ft (fish tight and slow it down \u2014 pressure rising)",
     "method_lean": "Fly fishing",
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
     "fly_options": [
