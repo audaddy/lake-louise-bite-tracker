@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T13:04:28-08:00",
-  "score": 44,
+  "timestamp": "2026-12-26T13:17:34-08:00",
+  "score": 58,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -12,30 +12,28 @@
     "type": "moonrise",
     "time": "2026-12-26T20:10:16-08:00"
   },
-  "pressure_trend_hpa": 1.6,
+  "pressure_trend_hpa": 1.8,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 88.5,
+  "moon_illumination_pct": 88.4,
   "temp_f": 46.0,
-  "surface_pressure_hpa": 997.8,
+  "surface_pressure_hpa": 998.0,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 15.5,
+  "wind_mph": 14.8,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
     "cloud_cover": 12,
-    "wind": -8
+    "wind": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
     "Overcast skies have a favorable impact on biting activity"
   ],
-  "negative_factors": [
-    "Strong winds make conditions tougher"
-  ],
+  "negative_factors": [],
   "light_phase": "day",
   "tactics": {
     "species_pick": "Rainbow trout",
