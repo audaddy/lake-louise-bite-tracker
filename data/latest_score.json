@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T17:18:12-08:00",
-  "score": 55,
+  "timestamp": "2026-12-26T17:34:35-08:00",
+  "score": 43,
   "tier": "Fair",
   "species_note": "Rainbow trout \u2014 fair conditions",
   "message": "Fair trout conditions right now. Could go either way.",
@@ -12,35 +12,33 @@
     "type": "moonrise",
     "time": "2026-12-26T20:10:16-08:00"
   },
-  "pressure_trend_hpa": 5.5,
+  "pressure_trend_hpa": 5.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
-  "in_dawn_dusk": true,
+  "in_dawn_dusk": false,
   "moon_illumination_pct": 87.1,
-  "temp_f": 39.3,
-  "surface_pressure_hpa": 1004.0,
+  "temp_f": 41.2,
+  "surface_pressure_hpa": 1004.4,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 10.6,
-  "precip_in": 0.016,
+  "wind_mph": 11.5,
+  "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": -10,
     "cloud_cover": 12,
-    "wind": 6,
-    "dawn_dusk": 12
+    "wind": 6
   },
   "positive_factors": [
-    "Overcast skies have a favorable impact on biting activity",
-    "Low-light dawn/dusk window \u2014 prime feeding time"
+    "Overcast skies have a favorable impact on biting activity"
   ],
   "negative_factors": [
     "Sharply rising pressure tends to slow the bite"
   ],
-  "light_phase": "dawn_dusk",
+  "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~39\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover \u2014 favor the windward shore",
     "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
     "depth": "Shallow \u2014 top ~0\u20138 ft (fish tight and slow it down \u2014 pressure rising)",
