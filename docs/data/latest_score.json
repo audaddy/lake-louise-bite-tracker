@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T12:17:27-08:00",
+  "timestamp": "2026-12-28T12:33:35-08:00",
   "score": 84,
   "tier": "Excellent",
   "species_note": "Rainbow trout \u2014 excellent window",
@@ -12,16 +12,16 @@
     "type": "moonrise",
     "time": "2026-12-28T22:49:50-08:00"
   },
-  "pressure_trend_hpa": -3.0,
+  "pressure_trend_hpa": -3.1,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 70.6,
-  "temp_f": 46.0,
-  "surface_pressure_hpa": 990.1,
+  "moon_illumination_pct": 70.5,
+  "temp_f": 46.3,
+  "surface_pressure_hpa": 990.3,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 4.8,
+  "wind_mph": 6.5,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
