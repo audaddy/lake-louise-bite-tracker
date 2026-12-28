@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-27T23:47:29-08:00",
-  "score": 77,
+  "timestamp": "2026-12-28T00:08:44-08:00",
+  "score": 71,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -12,35 +12,34 @@
     "type": "moonset",
     "time": "2026-12-28T10:51:19-08:00"
   },
-  "pressure_trend_hpa": -2.1,
+  "pressure_trend_hpa": -2.7,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 75.8,
-  "temp_f": 41.4,
-  "surface_pressure_hpa": 1001.7,
+  "moon_illumination_pct": 75.6,
+  "temp_f": 42.0,
+  "surface_pressure_hpa": 1000.5,
   "cloud_cover_pct": 100.0,
-  "wind_mph": 4.4,
+  "wind_mph": 1.6,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 18,
     "cloud_cover": 12,
-    "wind": 12
+    "wind": 6
   },
   "positive_factors": [
     "Falling barometric pressure \u2014 fish often feed ahead of a front",
-    "Overcast skies have a favorable impact on biting activity",
-    "A light breeze/ripple has a very favorable effect"
+    "Overcast skies have a favorable impact on biting activity"
   ],
   "negative_factors": [],
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
-    "where": "Shoreline & shallow cover \u2014 favor the windward shore",
-    "where_reason": "fish push shallow toward the bank in low light / cool water; wind stacks plankton and baitfish on the wind-blown bank",
+    "species_reason": "cool water ~42\u00b0F favors trout; bass sluggish",
+    "where": "Shoreline & shallow cover",
+    "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
     "method_lean": "Fly fishing",
     "method_reason": "calm-ish water and a trout bite suit fly presentations",
@@ -78,10 +77,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": "highscore@2026-12-27T23",
+    "period_key": "highscore@2026-12-28T00",
     "score_ge_70": true
   }
 }
