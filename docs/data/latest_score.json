@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T02:33:21-08:00",
+  "timestamp": "2026-12-30T02:47:48-08:00",
   "score": 65,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -12,16 +12,16 @@
     "type": "moonset",
     "time": "2026-12-30T11:25:54-08:00"
   },
-  "pressure_trend_hpa": 0.3,
+  "pressure_trend_hpa": 0.0,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 53.8,
-  "temp_f": 40.6,
+  "moon_illumination_pct": 53.7,
+  "temp_f": 40.3,
   "surface_pressure_hpa": 984.2,
   "cloud_cover_pct": 0.0,
-  "wind_mph": 3.2,
+  "wind_mph": 3.0,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
@@ -41,7 +41,7 @@
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~41\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~40\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
