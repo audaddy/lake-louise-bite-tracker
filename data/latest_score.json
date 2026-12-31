@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T21:06:09-08:00",
-  "score": 66,
+  "timestamp": "2026-12-30T21:17:44-08:00",
+  "score": 70,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
   "message": "Good conditions for trout right now. Worth a cast.",
@@ -18,21 +18,21 @@
   "in_minor_period": false,
   "in_dawn_dusk": false,
   "moon_illumination_pct": 45.7,
-  "temp_f": 40.5,
-  "surface_pressure_hpa": 988.6,
-  "cloud_cover_pct": 67.0,
-  "wind_mph": 8.3,
+  "temp_f": 40.1,
+  "surface_pressure_hpa": 988.9,
+  "cloud_cover_pct": 73.0,
+  "wind_mph": 9.4,
   "precip_in": 0.0,
   "score_breakdown": {
     "baseline": 35,
     "pressure": 5,
-    "cloud_cover": 8,
+    "cloud_cover": 12,
     "wind": 12,
     "moon_phase": 6
   },
   "positive_factors": [
     "Slightly rising pressure \u2014 neutral to mild",
-    "Partly cloudy skies are mildly favorable",
+    "Overcast skies have a favorable impact on biting activity",
     "A light breeze/ripple has a very favorable effect",
     "Moon phase is favorable"
   ],
@@ -80,10 +80,10 @@
   },
   "notification": {
     "fired": false,
-    "status": "skipped (dedup or below threshold)"
+    "status": "would notify, but NTFY_TOPIC is unset"
   },
   "last_notified": {
-    "period_key": null,
-    "score_ge_70": false
+    "period_key": "highscore@2026-12-30T21",
+    "score_ge_70": true
   }
 }
