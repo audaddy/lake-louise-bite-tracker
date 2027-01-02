@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T01:17:27-08:00",
+  "timestamp": "2027-01-02T01:33:49-08:00",
   "score": 71,
   "tier": "Good",
   "species_note": "Rainbow trout \u2014 good window",
@@ -12,13 +12,13 @@
     "type": "moonrise",
     "time": "2027-01-02T03:39:20-08:00"
   },
-  "pressure_trend_hpa": -0.5,
+  "pressure_trend_hpa": -0.2,
   "species": "trout",
   "in_major_period": false,
   "in_minor_period": false,
   "in_dawn_dusk": false,
-  "moon_illumination_pct": 25.1,
-  "temp_f": 36.8,
+  "moon_illumination_pct": 25.0,
+  "temp_f": 33.7,
   "surface_pressure_hpa": 997.6,
   "cloud_cover_pct": 100.0,
   "wind_mph": 3.0,
@@ -38,7 +38,7 @@
   "light_phase": "night",
   "tactics": {
     "species_pick": "Rainbow trout",
-    "species_reason": "cool water ~37\u00b0F favors trout; bass sluggish",
+    "species_reason": "cool water ~34\u00b0F favors trout; bass sluggish",
     "where": "Shoreline & shallow cover",
     "where_reason": "fish push shallow toward the bank in low light / cool water",
     "depth": "Shallow \u2014 top ~0\u20138 ft",
